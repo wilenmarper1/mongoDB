@@ -1,0 +1,63 @@
+[{
+  "_id": {
+    "$oid": "60d5ec49c6d3b4e7a3b0f5e1"
+  },
+  "nombre": "Laptops y PCs",
+  "descripcion": "Equipos de cómputo portátiles y de escritorio."
+},
+{
+  "_id": {
+    "$oid": "60d5ec49c6d3b4e7a3b0f5e2"
+  },
+  "nombre": "Monitores y Proyectores",
+  "descripcion": "Dispositivos de salida de video y visualización."
+},
+{
+  "_id": {
+    "$oid": "60d5ec49c6d3b4e7a3b0f5e3"
+  },
+  "nombre": "Periféricos",
+  "descripcion": "Dispositivos de entrada como teclados, mouses y webcams."
+},
+{
+  "_id": {
+    "$oid": "60d5ec49c6d3b4e7a3b0f5e4"
+  },
+  "nombre": "Almacenamiento",
+  "descripcion": "Discos duros (HDD, SSD) y memorias portátiles."
+},
+{
+  "_id": {
+    "$oid": "60d5ec49c6d3b4e7a3b0f5e5"
+  },
+  "nombre": "Impresión y Escaneo",
+  "descripcion": "Impresoras, escáneres y consumibles (tóner/cartuchos)."
+},
+{
+  "_id": {
+    "$oid": "60d5ec49c6d3b4e7a3b0f5e6"
+  },
+  "nombre": "Smartphones y Accesorios Móviles",
+  "descripcion": "Teléfonos inteligentes, cargadores y baterías externas."
+},
+{
+  "_id": {
+    "$oid": "60d5ec49c6d3b4e7a3b0f5e7"
+  },
+  "nombre": "Tablets y E-Readers",
+  "descripcion": "Dispositivos de lectura y tabletas multimedia."
+},
+{
+  "_id": {
+    "$oid": "60d5ec49c6d3b4e7a3b0f5e8"
+  },
+  "nombre": "Audio",
+  "descripcion": "Audífonos, parlantes y sistemas de sonido."
+},
+{
+  "_id": {
+    "$oid": "60d5ec49c6d3b4e7a3b0f5e9"
+  },
+  "nombre": "Redes y Conectividad",
+  "descripcion": "Routers, extensores Wi-Fi y dispositivos de seguridad."
+}]

@@ -1,0 +1,1167 @@
+[{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad955"
+  },
+  "nombre": "Laptop Lenovo",
+  "descripcion": "Laptop con procesador i5 y 8GB RAM",
+  "precio": 2300000,
+  "stock": 20,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e1",
+  "caracteristicas": {
+    "marca": "Lenovo",
+    "ram": "8GB",
+    "procesador": "Intel Core i5"
+  },
+  "fecha_registro": "2025-11-15T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad956"
+  },
+  "nombre": "Monitor LED 27 pulgadas",
+  "descripcion": "Monitor Full HD con tecnología IPS",
+  "precio": 950000,
+  "stock": 30,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e2",
+  "caracteristicas": {
+    "marca": "Samsung",
+    "resolucion": "1920x1080",
+    "tasa_refresco": "75Hz"
+  },
+  "fecha_registro": "2025-11-18T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad957"
+  },
+  "nombre": "Mouse Óptico Inalámbrico",
+  "descripcion": "Mouse ergonómico de 6 botones",
+  "precio": 85000,
+  "stock": 120,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e3",
+  "caracteristicas": {
+    "marca": "Logitech",
+    "tipo_conexion": "Inalámbrico (USB)",
+    "dpi_max": "1600"
+  },
+  "fecha_registro": "2025-11-01T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad958"
+  },
+  "nombre": "Disco Duro SSD 1TB",
+  "descripcion": "Unidad de estado sólido para alto rendimiento",
+  "precio": 450000,
+  "stock": 50,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e4",
+  "caracteristicas": {
+    "marca": "Kingston",
+    "capacidad": "1TB",
+    "velocidad_lectura": "550MB/s"
+  },
+  "fecha_registro": "2025-11-05T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad959"
+  },
+  "nombre": "Teclado Mecánico RGB",
+  "descripcion": "Teclado mecánico con switches Cherry MX Red",
+  "precio": 320000,
+  "stock": 25,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e3",
+  "caracteristicas": {
+    "marca": "Razer",
+    "tipo_switch": "Mecánico",
+    "iluminacion": "RGB"
+  },
+  "fecha_registro": "2025-10-25T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad95a"
+  },
+  "nombre": "Impresora Multifuncional",
+  "descripcion": "Imprime, copia y escanea a color",
+  "precio": 680000,
+  "stock": 10,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e5",
+  "caracteristicas": {
+    "marca": "Epson",
+    "tecnologia": "Inyección de tinta",
+    "conexion": "Wi-Fi"
+  },
+  "fecha_registro": "2025-11-10T00:00:00Z",
+  "activo": false
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad95b"
+  },
+  "nombre": "Smartphone Galaxy S23",
+  "descripcion": "Teléfono de alta gama con cámara 50MP",
+  "precio": 3800000,
+  "stock": 45,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e6",
+  "caracteristicas": {
+    "marca": "Samsung",
+    "sistema_operativo": "Android",
+    "almacenamiento": "256GB"
+  },
+  "fecha_registro": "2025-10-01T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad95c"
+  },
+  "nombre": "Tablet Fire HD 10",
+  "descripcion": "Tablet de 10 pulgadas para entretenimiento",
+  "precio": 550000,
+  "stock": 60,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e7",
+  "caracteristicas": {
+    "marca": "Amazon",
+    "pantalla": "10.1 pulgadas",
+    "bateria": "12 horas"
+  },
+  "fecha_registro": "2025-09-15T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad95d"
+  },
+  "nombre": "Audífonos Bluetooth Over-Ear",
+  "descripcion": "Audífonos con cancelación de ruido activa",
+  "precio": 420000,
+  "stock": 80,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e8",
+  "caracteristicas": {
+    "marca": "Sony",
+    "tipo": "Over-Ear",
+    "autonomia": "30 horas"
+  },
+  "fecha_registro": "2025-10-10T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad95e"
+  },
+  "nombre": "Webcam Full HD Pro",
+  "descripcion": "Cámara web para streaming y videoconferencias",
+  "precio": 160000,
+  "stock": 90,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e3",
+  "caracteristicas": {
+    "marca": "Logitech",
+    "resolucion": "1080p",
+    "microfono": "Doble integrado"
+  },
+  "fecha_registro": "2025-11-08T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad95f"
+  },
+  "nombre": "Router Wi-Fi 6 AX1800",
+  "descripcion": "Router de doble banda de alta velocidad",
+  "precio": 280000,
+  "stock": 40,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e9",
+  "caracteristicas": {
+    "marca": "TP-Link",
+    "estandar": "Wi-Fi 6",
+    "velocidad_max": "1.8 Gbps"
+  },
+  "fecha_registro": "2025-09-20T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad960"
+  },
+  "nombre": "Tarjeta Gráfica RTX 4070",
+  "descripcion": "GPU de alto rendimiento para gaming",
+  "precio": 4500000,
+  "stock": 8,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e10",
+  "caracteristicas": {
+    "marca": "NVIDIA",
+    "memoria": "12GB GDDR6X",
+    "interfaz": "PCIe 4.0"
+  },
+  "fecha_registro": "2025-10-12T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad961"
+  },
+  "nombre": "Memoria RAM DDR4 16GB",
+  "descripcion": "Módulo de RAM de 3200MHz",
+  "precio": 350000,
+  "stock": 70,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e10",
+  "caracteristicas": {
+    "marca": "Corsair",
+    "capacidad": "16GB (2x8GB)",
+    "frecuencia": "3200 MHz"
+  },
+  "fecha_registro": "2025-11-03T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad962"
+  },
+  "nombre": "Licencia Antivirus 1 Año",
+  "descripcion": "Protección completa para 3 dispositivos",
+  "precio": 120000,
+  "stock": 200,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e11",
+  "caracteristicas": {
+    "marca": "Kaspersky",
+    "duracion": "12 meses",
+    "cobertura": "3 PC/Mac/Móvil"
+  },
+  "fecha_registro": "2025-11-16T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad963"
+  },
+  "nombre": "Smartwatch Serie 7",
+  "descripcion": "Reloj inteligente con GPS y monitor de salud",
+  "precio": 1400000,
+  "stock": 22,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e6",
+  "caracteristicas": {
+    "marca": "Apple",
+    "pantalla": "Always-On Retina",
+    "resistencia_agua": "Sí"
+  },
+  "fecha_registro": "2025-09-01T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad964"
+  },
+  "nombre": "Consola de Videojuegos PS5",
+  "descripcion": "Consola de última generación con ultra alta velocidad",
+  "precio": 2800000,
+  "stock": 5,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e12",
+  "caracteristicas": {
+    "marca": "Sony",
+    "almacenamiento": "825GB SSD",
+    "resolucion": "4K 120Hz"
+  },
+  "fecha_registro": "2025-10-28T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad965"
+  },
+  "nombre": "Cable HDMI 2.1 3 Metros",
+  "descripcion": "Cable de alta velocidad para 8K",
+  "precio": 65000,
+  "stock": 150,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e13",
+  "caracteristicas": {
+    "marca": "Ugreen",
+    "version": "HDMI 2.1",
+    "longitud": "3m"
+  },
+  "fecha_registro": "2025-08-10T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad966"
+  },
+  "nombre": "Cargador Rápido USB-C 65W",
+  "descripcion": "Cargador GaN compacto para laptops y móviles",
+  "precio": 110000,
+  "stock": 110,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e13",
+  "caracteristicas": {
+    "marca": "Baseus",
+    "potencia": "65W",
+    "puertos": "2x USB-C, 1x USB-A"
+  },
+  "fecha_registro": "2025-11-12T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad967"
+  },
+  "nombre": "Micrófono Condensador USB",
+  "descripcion": "Micrófono profesional para podcasting y estudio",
+  "precio": 700000,
+  "stock": 18,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e8",
+  "caracteristicas": {
+    "marca": "Blue Yeti",
+    "patrones_polares": "4",
+    "conexion": "USB"
+  },
+  "fecha_registro": "2025-09-29T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad968"
+  },
+  "nombre": "Silla Gamer Ergonómica",
+  "descripcion": "Silla con soporte lumbar y reposabrazos 4D",
+  "precio": 850000,
+  "stock": 12,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e14",
+  "caracteristicas": {
+    "marca": "Secretlab",
+    "material": "Cuero PU",
+    "inclinacion_max": "165 grados"
+  },
+  "fecha_registro": "2025-10-15T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad969"
+  },
+  "nombre": "Disco Duro Externo 2TB",
+  "descripcion": "Almacenamiento portátil USB 3.0",
+  "precio": 380000,
+  "stock": 65,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e4",
+  "caracteristicas": {
+    "marca": "Seagate",
+    "capacidad": "2TB",
+    "interfaz": "USB 3.0"
+  },
+  "fecha_registro": "2025-08-20T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad96a"
+  },
+  "nombre": "Cámara Mirrorless A7 III",
+  "descripcion": "Cámara full-frame profesional",
+  "precio": 7000000,
+  "stock": 4,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e15",
+  "caracteristicas": {
+    "marca": "Sony",
+    "resolucion_sensor": "24.2 MP",
+    "video_max": "4K"
+  },
+  "fecha_registro": "2025-11-04T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad96b"
+  },
+  "nombre": "Lente 50mm f/1.8",
+  "descripcion": "Lente prime para retratos",
+  "precio": 500000,
+  "stock": 14,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e15",
+  "caracteristicas": {
+    "marca": "Canon",
+    "apertura_max": "f/1.8",
+    "montura": "EF"
+  },
+  "fecha_registro": "2025-10-08T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad96c"
+  },
+  "nombre": "Drone Plegable 4K",
+  "descripcion": "Drone con cámara 4K y GPS",
+  "precio": 1800000,
+  "stock": 7,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e16",
+  "caracteristicas": {
+    "marca": "DJI",
+    "resolucion_video": "4K",
+    "tiempo_vuelo": "30 min"
+  },
+  "fecha_registro": "2025-09-25T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad96d"
+  },
+  "nombre": "Proyector Mini Portátil",
+  "descripcion": "Proyector de bolsillo con batería integrada",
+  "precio": 750000,
+  "stock": 28,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e2",
+  "caracteristicas": {
+    "marca": "Anker",
+    "brillo": "200 ANSI Lumens",
+    "resolucion": "720p"
+  },
+  "fecha_registro": "2025-11-09T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad96e"
+  },
+  "nombre": "Sistema de Sonido 5.1",
+  "descripcion": "Parlantes envolventes para cine en casa",
+  "precio": 1200000,
+  "stock": 10,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e8",
+  "caracteristicas": {
+    "marca": "Logitech",
+    "potencia": "500W RMS",
+    "configuracion": "5.1"
+  },
+  "fecha_registro": "2025-08-01T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad96f"
+  },
+  "nombre": "Kit de Teclado y Mouse Inalámbrico",
+  "descripcion": "Combo básico para oficina",
+  "precio": 120000,
+  "stock": 100,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e3",
+  "caracteristicas": {
+    "marca": "HP",
+    "tipo_mouse": "Óptico",
+    "tipo_teclado": "Membrana"
+  },
+  "fecha_registro": "2025-11-14T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad970"
+  },
+  "nombre": "Software de Contabilidad",
+  "descripcion": "Licencia anual para pequeñas empresas",
+  "precio": 600000,
+  "stock": 50,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e11",
+  "caracteristicas": {
+    "marca": "ContaPlus",
+    "licencia": "Anual",
+    "usuarios_max": "5"
+  },
+  "fecha_registro": "2025-09-07T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad971"
+  },
+  "nombre": "Cable Ethernet Cat 6 10m",
+  "descripcion": "Cable de red de alta velocidad",
+  "precio": 45000,
+  "stock": 200,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e13",
+  "caracteristicas": {
+    "marca": "Generic",
+    "tipo": "Cat 6",
+    "blindaje": "UTP"
+  },
+  "fecha_registro": "2025-11-06T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad972"
+  },
+  "nombre": "Adaptador USB-C a HDMI",
+  "descripcion": "Conecta tu laptop a un monitor externo",
+  "precio": 70000,
+  "stock": 130,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e13",
+  "caracteristicas": {
+    "marca": "Vention",
+    "entrada": "USB-C",
+    "salida": "HDMI 4K"
+  },
+  "fecha_registro": "2025-10-30T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad973"
+  },
+  "nombre": "Power Bank 20000mAh",
+  "descripcion": "Batería externa de gran capacidad con carga rápida",
+  "precio": 190000,
+  "stock": 75,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e6",
+  "caracteristicas": {
+    "marca": "Xiaomi",
+    "capacidad": "20000mAh",
+    "potencia_max": "30W"
+  },
+  "fecha_registro": "2025-09-12T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad974"
+  },
+  "nombre": "E-Reader Paperwhite",
+  "descripcion": "Lector de libros electrónicos con luz ajustable",
+  "precio": 650000,
+  "stock": 35,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e7",
+  "caracteristicas": {
+    "marca": "Kindle",
+    "pantalla": "6.8 pulgadas",
+    "almacenamiento": "8GB"
+  },
+  "fecha_registro": "2025-10-20T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad975"
+  },
+  "nombre": "Auriculares In-Ear TWS",
+  "descripcion": "Auriculares True Wireless Stereo",
+  "precio": 150000,
+  "stock": 180,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e8",
+  "caracteristicas": {
+    "marca": "JBL",
+    "conexion": "Bluetooth 5.0",
+    "autonomia_total": "20 horas"
+  },
+  "fecha_registro": "2025-09-05T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad976"
+  },
+  "nombre": "Cámara de Seguridad IP",
+  "descripcion": "Cámara Wi-Fi 1080p para exteriores",
+  "precio": 220000,
+  "stock": 55,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e9",
+  "caracteristicas": {
+    "marca": "Hikvision",
+    "resolucion": "2MP (1080p)",
+    "vision_nocturna": "30m"
+  },
+  "fecha_registro": "2025-10-22T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad977"
+  },
+  "nombre": "Procesador Intel Core i9",
+  "descripcion": "CPU de 14ª generación de alto rendimiento",
+  "precio": 3500000,
+  "stock": 10,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e10",
+  "caracteristicas": {
+    "marca": "Intel",
+    "nucleos": "24",
+    "frecuencia_base": "3.0 GHz"
+  },
+  "fecha_registro": "2025-11-02T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad978"
+  },
+  "nombre": "Placa Base Z790",
+  "descripcion": "Motherboard para procesadores Intel de última generación",
+  "precio": 1100000,
+  "stock": 15,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e10",
+  "caracteristicas": {
+    "marca": "ASUS",
+    "socket": "LGA 1700",
+    "soporte_ram": "DDR5"
+  },
+  "fecha_registro": "2025-11-11T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad979"
+  },
+  "nombre": "Sistema Operativo Windows 11",
+  "descripcion": "Licencia digital Home Edition",
+  "precio": 550000,
+  "stock": 90,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e11",
+  "caracteristicas": {
+    "marca": "Microsoft",
+    "edicion": "Home",
+    "formato": "Digital"
+  },
+  "fecha_registro": "2025-08-25T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad97a"
+  },
+  "nombre": "Controlador Inalámbrico Xbox",
+  "descripcion": "Mando para consolas y PC",
+  "precio": 240000,
+  "stock": 40,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e12",
+  "caracteristicas": {
+    "marca": "Microsoft",
+    "conexion": "Bluetooth/USB",
+    "compatibilidad": "Xbox/PC"
+  },
+  "fecha_registro": "2025-10-06T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad97b"
+  },
+  "nombre": "Cable USB-C a Lightning",
+  "descripcion": "Cable de carga rápida para iPhone/iPad",
+  "precio": 55000,
+  "stock": 170,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e13",
+  "caracteristicas": {
+    "marca": "Belkin",
+    "certificacion": "MFi",
+    "potencia_max": "20W"
+  },
+  "fecha_registro": "2025-11-13T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad97c"
+  },
+  "nombre": "Convertidor de Voltaje 110V/220V",
+  "descripcion": "Adaptador universal de viaje",
+  "precio": 95000,
+  "stock": 85,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e13",
+  "caracteristicas": {
+    "marca": "TravelPro",
+    "potencia_max": "150W",
+    "enchufes": "Universal"
+  },
+  "fecha_registro": "2025-09-18T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad97d"
+  },
+  "nombre": "Tarjeta MicroSD 256GB",
+  "descripcion": "Memoria de alta velocidad U3 para 4K",
+  "precio": 180000,
+  "stock": 140,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e4",
+  "caracteristicas": {
+    "marca": "SanDisk",
+    "clase": "V30/U3",
+    "velocidad_lectura": "170MB/s"
+  },
+  "fecha_registro": "2025-10-03T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad97e"
+  },
+  "nombre": "Trípode para Cámara Profesional",
+  "descripcion": "Trípode de aluminio con rótula de bola",
+  "precio": 400000,
+  "stock": 20,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e15",
+  "caracteristicas": {
+    "marca": "Manfrotto",
+    "altura_max": "160 cm",
+    "capacidad_carga": "8 kg"
+  },
+  "fecha_registro": "2025-10-27T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad97f"
+  },
+  "nombre": "Filtro UV 77mm",
+  "descripcion": "Filtro protector de lente UV",
+  "precio": 75000,
+  "stock": 30,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e15",
+  "caracteristicas": {
+    "marca": "Hoya",
+    "diametro": "77mm",
+    "tipo": "UV Protector"
+  },
+  "fecha_registro": "2025-09-22T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad980"
+  },
+  "nombre": "Batería para Drone (Extra)",
+  "descripcion": "Batería de repuesto de alta capacidad",
+  "precio": 300000,
+  "stock": 15,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e16",
+  "caracteristicas": {
+    "marca": "DJI",
+    "capacidad": "5000mAh",
+    "voltaje": "15.2V"
+  },
+  "fecha_registro": "2025-11-17T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad981"
+  },
+  "nombre": "Laptop Gaming ROG Zephyrus",
+  "descripcion": "Laptop con RTX 4080 y 32GB RAM",
+  "precio": 9500000,
+  "stock": 5,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e1",
+  "caracteristicas": {
+    "marca": "ASUS",
+    "ram": "32GB",
+    "procesador": "Intel Core i9"
+  },
+  "fecha_registro": "2025-11-19T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad982"
+  },
+  "nombre": "Monitor Curvo Ultrawide",
+  "descripcion": "Monitor 34 pulgadas 1440p 144Hz",
+  "precio": 2500000,
+  "stock": 11,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e2",
+  "caracteristicas": {
+    "marca": "LG",
+    "resolucion": "3440x1440",
+    "curvatura": "1000R"
+  },
+  "fecha_registro": "2025-09-28T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad983"
+  },
+  "nombre": "Alfombrilla Gaming XL",
+  "descripcion": "Alfombrilla grande para mouse y teclado",
+  "precio": 60000,
+  "stock": 150,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e3",
+  "caracteristicas": {
+    "marca": "SteelSeries",
+    "superficie": "Microfibra",
+    "dimensiones": "900x400 mm"
+  },
+  "fecha_registro": "2025-10-04T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad984"
+  },
+  "nombre": "Disco Duro SSD NVMe 2TB",
+  "descripcion": "SSD M.2 PCIe 4.0 de velocidad extrema",
+  "precio": 900000,
+  "stock": 40,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e4",
+  "caracteristicas": {
+    "marca": "Crucial",
+    "formato": "M.2 2280",
+    "velocidad_lectura": "7000MB/s"
+  },
+  "fecha_registro": "2025-11-20T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad985"
+  },
+  "nombre": "Impresora Láser Monocromo",
+  "descripcion": "Impresora de alta velocidad para oficina",
+  "precio": 450000,
+  "stock": 25,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e5",
+  "caracteristicas": {
+    "marca": "Brother",
+    "tecnologia": "Láser",
+    "velocidad_ppm": "30 ppm"
+  },
+  "fecha_registro": "2025-09-03T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad986"
+  },
+  "nombre": "Tóner Negro Compatible",
+  "descripcion": "Cartucho de tóner de alto rendimiento",
+  "precio": 110000,
+  "stock": 80,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e5",
+  "caracteristicas": {
+    "marca": "Generico",
+    "rendimiento": "3000 páginas",
+    "color": "Negro"
+  },
+  "fecha_registro": "2025-11-07T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad987"
+  },
+  "nombre": "iPhone 15 Pro",
+  "descripcion": "Último modelo con chip A17 Bionic",
+  "precio": 5200000,
+  "stock": 20,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e6",
+  "caracteristicas": {
+    "marca": "Apple",
+    "sistema_operativo": "iOS",
+    "almacenamiento": "128GB"
+  },
+  "fecha_registro": "2025-10-14T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad988"
+  },
+  "nombre": "Funda Protectora para Tablet",
+  "descripcion": "Funda resistente con soporte para Fire HD 10",
+  "precio": 75000,
+  "stock": 95,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e7",
+  "caracteristicas": {
+    "marca": "Speck",
+    "material": "Silicona/PC",
+    "compatibilidad": "Fire HD 10"
+  },
+  "fecha_registro": "2025-09-09T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad989"
+  },
+  "nombre": "Parlante Portátil Bluetooth",
+  "descripcion": "Parlante a prueba de agua con sonido potente",
+  "precio": 280000,
+  "stock": 55,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e8",
+  "caracteristicas": {
+    "marca": "JBL",
+    "certificacion_ip": "IPX7",
+    "potencia": "20W"
+  },
+  "fecha_registro": "2025-11-04T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad98a"
+  },
+  "nombre": "Extensor de Cobertura Wi-Fi",
+  "descripcion": "Repetidor de doble banda AC1200",
+  "precio": 130000,
+  "stock": 70,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e9",
+  "caracteristicas": {
+    "marca": "Netgear",
+    "banda": "Doble banda",
+    "puertos_ethernet": "1"
+  },
+  "fecha_registro": "2025-10-24T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad98b"
+  },
+  "nombre": "Ventilador para CPU Líquido",
+  "descripcion": "Kit de refrigeración líquida de 240mm",
+  "precio": 450000,
+  "stock": 20,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e10",
+  "caracteristicas": {
+    "marca": "Cooler Master",
+    "radiador": "240mm",
+    "iluminacion": "ARGB"
+  },
+  "fecha_registro": "2025-11-21T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad98c"
+  },
+  "nombre": "Software de Diseño Gráfico",
+  "descripcion": "Suscripción anual a suite creativa",
+  "precio": 1500000,
+  "stock": 30,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e11",
+  "caracteristicas": {
+    "marca": "Adobe",
+    "licencia": "Anual",
+    "productos": "Photoshop, Illustrator"
+  },
+  "fecha_registro": "2025-08-30T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad98d"
+  },
+  "nombre": "Juego de Consola - FIFA 26",
+  "descripcion": "Juego de fútbol para PS5",
+  "precio": 300000,
+  "stock": 50,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e12",
+  "caracteristicas": {
+    "marca": "EA Sports",
+    "plataforma": "PS5",
+    "genero": "Deportes"
+  },
+  "fecha_registro": "2025-10-18T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad98e"
+  },
+  "nombre": "Base Enfriadora para Laptop",
+  "descripcion": "Base con 4 ventiladores y altura ajustable",
+  "precio": 100000,
+  "stock": 60,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e14",
+  "caracteristicas": {
+    "marca": "Targus",
+    "tamaño_max_laptop": "17 pulgadas",
+    "material": "Aluminio"
+  },
+  "fecha_registro": "2025-09-17T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad98f"
+  },
+  "nombre": "Mochila para Laptop 15.6\"",
+  "descripcion": "Mochila resistente al agua con puerto USB",
+  "precio": 180000,
+  "stock": 45,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e14",
+  "caracteristicas": {
+    "marca": "Dell",
+    "material": "Poliéster",
+    "compartimentos": "Múltiples"
+  },
+  "fecha_registro": "2025-11-22T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad990"
+  },
+  "nombre": "Kit de Limpieza Electrónica",
+  "descripcion": "Kit para limpiar pantallas y teclados",
+  "precio": 35000,
+  "stock": 250,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e13",
+  "caracteristicas": {
+    "marca": "Generico",
+    "incluye": "Líquido, paño microfibra, cepillo",
+    "uso": "General"
+  },
+  "fecha_registro": "2025-08-15T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad991"
+  },
+  "nombre": "Flash de Cámara TTL",
+  "descripcion": "Flash externo con función TTL",
+  "precio": 650000,
+  "stock": 10,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e15",
+  "caracteristicas": {
+    "marca": "Godox",
+    "numero_guia": "GN60",
+    "modo_sincronizacion": "HSS"
+  },
+  "fecha_registro": "2025-10-02T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad992"
+  },
+  "nombre": "Gafas de Realidad Virtual VR",
+  "descripcion": "Casco VR standalone con alta resolución",
+  "precio": 1600000,
+  "stock": 18,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e12",
+  "caracteristicas": {
+    "marca": "Meta",
+    "resolucion_por_ojo": "2064x2208",
+    "conexion": "Wi-Fi"
+  },
+  "fecha_registro": "2025-09-24T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad993"
+  },
+  "nombre": "Repetidor Wi-Fi Malla",
+  "descripcion": "Sistema de red Mesh para toda la casa",
+  "precio": 780000,
+  "stock": 30,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e9",
+  "caracteristicas": {
+    "marca": "Tenda",
+    "unidades": "3-pack",
+    "cobertura": "Hasta 500m²"
+  },
+  "fecha_registro": "2025-11-05T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691bde7b549c60e4d44ad994"
+  },
+  "nombre": "Apple iPad Air (5ª Gen)",
+  "descripcion": "Tablet con chip M1 y pantalla Liquid Retina",
+  "precio": 2700000,
+  "stock": 12,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e7",
+  "caracteristicas": {
+    "marca": "Apple",
+    "chip": "M1",
+    "almacenamiento": "64GB"
+  },
+  "fecha_registro": "2025-10-16T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691e872b79b3c70910b3dad5"
+  },
+  "nombre": "Mouse Gamer",
+  "precio": 60000,
+  "stock": 20
+},
+{
+  "_id": {
+    "$oid": "691e8fc657b40e2c48db3feb"
+  },
+  "nombre": "Mouse Gamer",
+  "descripcion": "Mouse ergonómico de 6 botones",
+  "precio": 85000,
+  "stock": 120,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e3",
+  "caracteristicas": {
+    "marca": "Logitech",
+    "tipo_conexion": "Inalámbrico (USB)",
+    "dpi_max": "1600"
+  }
+},
+{
+  "_id": {
+    "$oid": "691e902557b40e2c48db3fec"
+  },
+  "nombre": "Mouse Gamer",
+  "descripcion": "Silla con soporte lumbar y reposabrazos 4D",
+  "precio": 850000,
+  "stock": 12,
+  "categoria_id": "60d5ec49c6d3b4e7a3b0f5e14",
+  "caracteristicas": {
+    "marca": "Secretlab",
+    "material": "Cuero PU",
+    "inclinacion_max": "165 grados"
+  },
+  "fecha_registro": "2025-10-15T00:00:00Z",
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691e91085fcd35bc03660d2c"
+  },
+  "nombre": "Laptop Lenovo",
+  "descripcion": "Laptop con procesador i5 y 8GB RAM",
+  "precio": 2300000,
+  "stock": 15,
+  "categoria_id": {
+    "$oid": "60d5ec49c6d3b4e7a3b0f5e1"
+  },
+  "caracteristicas": {
+    "marca": "Lenovo",
+    "ram": "8GB",
+    "procesador": "Intel Core i5"
+  },
+  "fecha_registro": {
+    "$date": "2025-11-15T00:00:00.000Z"
+  },
+  "activo": true
+},
+{
+  "_id": {
+    "$oid": "691e91735fcd35bc03660d2d"
+  },
+  "nombre": "Lapiz Lenovo",
+  "descripcion": "Laptop con procesador i5 y 8GB RAM",
+  "precio": 2300000,
+  "stock": 15,
+  "caracteristicas": {
+    "marca": "Lenovo",
+    "ram": "8GB",
+    "procesador": "Intel Core i5"
+  },
+  "fecha_registro": {
+    "$date": "2025-11-15T00:00:00.000Z"
+  },
+  "activo": true
+}]

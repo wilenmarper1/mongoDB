@@ -1,0 +1,393 @@
+[{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321a1"
+  },
+  "nombre": "Juan Pérez",
+  "email": "juan.perez@mail.com",
+  "direccion": "Calle 10 # 15-22",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-10-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321a2"
+  },
+  "nombre": "Ana María López",
+  "email": "ana.lopez@mail.com",
+  "direccion": "Carrera 45 # 50-10",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-09-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321a3"
+  },
+  "nombre": "Carlos Gómez",
+  "email": "carlos.gomez@empresa.com",
+  "direccion": "Avenida 8 # 21-30 Sur",
+  "rol": "administrador",
+  "fecha_registro": {
+    "$date": "2025-08-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321a4"
+  },
+  "nombre": "Sofía Torres",
+  "email": "sofia.torres@mail.com",
+  "direccion": "Transversal 70 # 100-50",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-11-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321a5"
+  },
+  "nombre": "Ricardo Mendoza",
+  "email": "ricardo.mendoza@mail.com",
+  "direccion": "Calle 50 # 3-12",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-07-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321a6"
+  },
+  "nombre": "Laura Sánchez",
+  "email": "laura.sanchez@empresa.com",
+  "direccion": "Carrera 9 # 12-80",
+  "rol": "vendedor",
+  "fecha_registro": {
+    "$date": "2025-09-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321a7"
+  },
+  "nombre": "Miguel Ángel Ríos",
+  "email": "miguel.rios@mail.com",
+  "direccion": "Diagonal 6 # 1-45",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-10-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321a8"
+  },
+  "nombre": "Daniela Castro",
+  "email": "daniela.castro@mail.com",
+  "direccion": "Calle 90 # 10-10",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-06-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321a9"
+  },
+  "nombre": "Andrés Felipe Marín",
+  "email": "andres.marin@empresa.com",
+  "direccion": "Calle 25 # 5-66",
+  "rol": "administrador",
+  "fecha_registro": {
+    "$date": "2025-08-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321aa"
+  },
+  "nombre": "Isabella Rojas",
+  "email": "isabella.rojas@mail.com",
+  "direccion": "Carrera 7 # 120-05",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-11-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321ab"
+  },
+  "nombre": "Javier Herrera",
+  "email": "javier.herrera@mail.com",
+  "direccion": "Avenida El Dorado # 68-50",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-07-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321ac"
+  },
+  "nombre": "Camila Vélez",
+  "email": "camila.velez@mail.com",
+  "direccion": "Calle 150 # 19-30",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-06-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321ad"
+  },
+  "nombre": "Sebastián Mora",
+  "email": "sebastian.mora@mail.com",
+  "direccion": "Transversal 80 # 7-11",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-09-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321ae"
+  },
+  "nombre": "Valeria Quintero",
+  "email": "valeria.quintero@mail.com",
+  "direccion": "Carrera 51 # 2-99",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-10-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321af"
+  },
+  "nombre": "Felipe Vargas",
+  "email": "felipe.vargas@mail.com",
+  "direccion": "Calle 40 # 13-05",
+  "rol": "vendedor",
+  "fecha_registro": {
+    "$date": "2025-05-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321b0"
+  },
+  "nombre": "Helena Duque",
+  "email": "helena.duque@mail.com",
+  "direccion": "Avenida Caracas # 72-50",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-11-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321b1"
+  },
+  "nombre": "Jorge Velásquez",
+  "email": "jorge.velasquez@mail.com",
+  "direccion": "Calle 24 # 6-30",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-06-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321b2"
+  },
+  "nombre": "Paula Andrea Ríos",
+  "email": "paula.rios@mail.com",
+  "direccion": "Carrera 6 # 10-18",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-09-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321b3"
+  },
+  "nombre": "Esteban Cuervo",
+  "email": "esteban.cuervo@empresa.com",
+  "direccion": "Calle 100 # 8-55",
+  "rol": "administrador",
+  "fecha_registro": {
+    "$date": "2025-07-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321b4"
+  },
+  "nombre": "Natalia Gil",
+  "email": "natalia.gil@mail.com",
+  "direccion": "Avenida Suba # 120-40",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-11-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321b5"
+  },
+  "nombre": "Alejandro Pérez",
+  "email": "alejandro.perez@mail.com",
+  "direccion": "Transversal 39 # 75-90",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-06-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321b6"
+  },
+  "nombre": "Mónica Londoño",
+  "email": "monica.londono@mail.com",
+  "direccion": "Calle 72 # 5-20",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-08-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321b7"
+  },
+  "nombre": "Gustavo Restrepo",
+  "email": "gustavo.restrepo@mail.com",
+  "direccion": "Carrera 15 # 86-34",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-05-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321b8"
+  },
+  "nombre": "Viviana Cortés",
+  "email": "viviana.cortes@mail.com",
+  "direccion": "Avenida 68 # 1-01",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-10-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321b9"
+  },
+  "nombre": "Mario Zuluaga",
+  "email": "mario.zuluaga@empresa.com",
+  "direccion": "Calle 13 # 60-10",
+  "rol": "vendedor",
+  "fecha_registro": {
+    "$date": "2025-07-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321ba"
+  },
+  "nombre": "Adriana Franco",
+  "email": "adriana.franco@mail.com",
+  "direccion": "Transversal 22 # 55-08",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-09-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321bb"
+  },
+  "nombre": "Rodrigo Silva",
+  "email": "rodrigo.silva@mail.com",
+  "direccion": "Carrera 72 # 134-20",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321bc"
+  },
+  "nombre": "Silvia Gómez",
+  "email": "silvia.gomez@mail.com",
+  "direccion": "Calle 85 # 4-55",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-10-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321bd"
+  },
+  "nombre": "Sergio Torres",
+  "email": "sergio.torres@empresa.com",
+  "direccion": "Avenida Jiménez # 10-33",
+  "rol": "administrador",
+  "fecha_registro": {
+    "$date": "2025-05-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321be"
+  },
+  "nombre": "Carolina Herrera",
+  "email": "carolina.herrera@mail.com",
+  "direccion": "Diagonal 50 # 50-50",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-11-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691fbe31391faab538d541a7"
+  },
+  "nombre": "Wilbin Marriaga",
+  "email": "cliente@correo.com",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-11-21T01:19:45.898Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691fbf0d7136d4bbc6bea530"
+  },
+  "nombre": " Rosa Muñoz",
+  "email": "cliente@correo.com",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-11-21T01:23:25.149Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691fca15b62ac14b4879caf6"
+  },
+  "nombre": "Jaime Rubiano Llorente",
+  "email": "cliente@correo.com",
+  "rol": "cliente",
+  "fecha_registro": {
+    "$date": "2025-11-21T02:10:29.729Z"
+  }
+}]

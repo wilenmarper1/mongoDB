@@ -1,0 +1,884 @@
+[{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321c0"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a1"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e1"
+      },
+      "cantidad": 1,
+      "precio_unitario": 2300000
+    },
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e3"
+      },
+      "cantidad": 2,
+      "precio_unitario": 85000
+    }
+  ],
+  "total": 2470000,
+  "fecha": {
+    "$date": "2025-11-15T10:30:00.000Z"
+  },
+  "estado": "entregada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321c1"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a2"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e6"
+      },
+      "cantidad": 1,
+      "precio_unitario": 3800000
+    }
+  ],
+  "total": 3800000,
+  "fecha": {
+    "$date": "2025-11-14T15:00:00.000Z"
+  },
+  "estado": "procesada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321c3"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a5"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e8"
+      },
+      "cantidad": 3,
+      "precio_unitario": 420000
+    }
+  ],
+  "total": 1260000,
+  "fecha": {
+    "$date": "2025-11-12T11:45:00.000Z"
+  },
+  "estado": "entregada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321c4"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a7"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e4"
+      },
+      "cantidad": 1,
+      "precio_unitario": 450000
+    }
+  ],
+  "total": 450000,
+  "fecha": {
+    "$date": "2025-11-11T14:20:00.000Z"
+  },
+  "estado": "procesada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321c7"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321ab"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e5"
+      },
+      "cantidad": 1,
+      "precio_unitario": 680000
+    }
+  ],
+  "total": 680000,
+  "fecha": {
+    "$date": "2025-11-08T08:00:00.000Z"
+  },
+  "estado": "procesada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321c8"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321ac"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e7"
+      },
+      "cantidad": 1,
+      "precio_unitario": 550000
+    },
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e7"
+      },
+      "cantidad": 1,
+      "precio_unitario": 650000
+    }
+  ],
+  "total": 1200000,
+  "fecha": {
+    "$date": "2025-11-07T12:00:00.000Z"
+  },
+  "estado": "cancelada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321c9"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321ad"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e9"
+      },
+      "cantidad": 1,
+      "precio_unitario": 280000
+    }
+  ],
+  "total": 280000,
+  "fecha": {
+    "$date": "2025-11-06T19:30:00.000Z"
+  },
+  "estado": "entregada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321cc"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321b1"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e4"
+      },
+      "cantidad": 5,
+      "precio_unitario": 380000
+    }
+  ],
+  "total": 1900000,
+  "fecha": {
+    "$date": "2025-11-03T17:30:00.000Z"
+  },
+  "estado": "entregada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321ce"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321b4"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e3"
+      },
+      "cantidad": 1,
+      "precio_unitario": 160000
+    },
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e8"
+      },
+      "cantidad": 1,
+      "precio_unitario": 700000
+    }
+  ],
+  "total": 860000,
+  "fecha": {
+    "$date": "2025-11-01T13:10:00.000Z"
+  },
+  "estado": "procesada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321d2"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321b8"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e6"
+      },
+      "cantidad": 2,
+      "precio_unitario": 5200000
+    }
+  ],
+  "total": 10400000,
+  "fecha": {
+    "$date": "2025-10-27T08:00:00.000Z"
+  },
+  "estado": "entregada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321d3"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321ba"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e5"
+      },
+      "cantidad": 3,
+      "precio_unitario": 450000
+    },
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e5"
+      },
+      "cantidad": 5,
+      "precio_unitario": 110000
+    }
+  ],
+  "total": 1900000,
+  "fecha": {
+    "$date": "2025-10-26T17:20:00.000Z"
+  },
+  "estado": "procesada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321d5"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321bc"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e4"
+      },
+      "cantidad": 1,
+      "precio_unitario": 900000
+    }
+  ],
+  "total": 900000,
+  "fecha": {
+    "$date": "2025-10-24T12:45:00.000Z"
+  },
+  "estado": "enviada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321d6"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321be"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e2"
+      },
+      "cantidad": 1,
+      "precio_unitario": 2500000
+    }
+  ],
+  "total": 2500000,
+  "fecha": {
+    "$date": "2025-10-23T09:15:00.000Z"
+  },
+  "estado": "entregada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321d8"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a2"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e8"
+      },
+      "cantidad": 4,
+      "precio_unitario": 150000
+    }
+  ],
+  "total": 600000,
+  "fecha": {
+    "$date": "2025-10-21T18:00:00.000Z"
+  },
+  "estado": "enviada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321da"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a5"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e7"
+      },
+      "cantidad": 1,
+      "precio_unitario": 650000
+    }
+  ],
+  "total": 650000,
+  "fecha": {
+    "$date": "2025-10-19T14:00:00.000Z"
+  },
+  "estado": "procesada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321dc"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a8"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e1"
+      },
+      "cantidad": 1,
+      "precio_unitario": 9500000
+    }
+  ],
+  "total": 9500000,
+  "fecha": {
+    "$date": "2025-10-17T15:30:00.000Z"
+  },
+  "estado": "entregada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321dd"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321aa"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e6"
+      },
+      "cantidad": 1,
+      "precio_unitario": 1400000
+    }
+  ],
+  "total": 1400000,
+  "fecha": {
+    "$date": "2025-10-16T11:40:00.000Z"
+  },
+  "estado": "procesada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321e1"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321ae"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e4"
+      },
+      "cantidad": 3,
+      "precio_unitario": 180000
+    }
+  ],
+  "total": 540000,
+  "fecha": {
+    "$date": "2025-10-12T16:45:00.000Z"
+  },
+  "estado": "procesada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321e6"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321b5"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e2"
+      },
+      "cantidad": 1,
+      "precio_unitario": 750000
+    }
+  ],
+  "total": 750000,
+  "fecha": {
+    "$date": "2025-10-07T13:20:00.000Z"
+  },
+  "estado": "enviada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321e7"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321b6"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e4"
+      },
+      "cantidad": 1,
+      "precio_unitario": 450000
+    },
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e3"
+      },
+      "cantidad": 1,
+      "precio_unitario": 320000
+    }
+  ],
+  "total": 770000,
+  "fecha": {
+    "$date": "2025-10-06T11:00:00.000Z"
+  },
+  "estado": "entregada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321ec"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321bc"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e8"
+      },
+      "cantidad": 1,
+      "precio_unitario": 1200000
+    }
+  ],
+  "total": 1200000,
+  "fecha": {
+    "$date": "2025-10-01T09:50:00.000Z"
+  },
+  "estado": "enviada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321ed"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321be"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e9"
+      },
+      "cantidad": 1,
+      "precio_unitario": 780000
+    },
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e9"
+      },
+      "cantidad": 1,
+      "precio_unitario": 130000
+    }
+  ],
+  "total": 910000,
+  "fecha": {
+    "$date": "2025-09-30T13:30:00.000Z"
+  },
+  "estado": "entregada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321ee"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a1"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e1"
+      },
+      "cantidad": 1,
+      "precio_unitario": 2300000
+    }
+  ],
+  "total": 2300000,
+  "fecha": {
+    "$date": "2025-09-29T17:00:00.000Z"
+  },
+  "estado": "procesada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321ef"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a2"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e3"
+      },
+      "cantidad": 10,
+      "precio_unitario": 85000
+    }
+  ],
+  "total": 850000,
+  "fecha": {
+    "$date": "2025-09-28T11:15:00.000Z"
+  },
+  "estado": "enviada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321f1"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a5"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e6"
+      },
+      "cantidad": 1,
+      "precio_unitario": 3800000
+    },
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e6"
+      },
+      "cantidad": 1,
+      "precio_unitario": 190000
+    }
+  ],
+  "total": 3990000,
+  "fecha": {
+    "$date": "2025-09-26T10:00:00.000Z"
+  },
+  "estado": "procesada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321f2"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a7"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e2"
+      },
+      "cantidad": 1,
+      "precio_unitario": 950000
+    }
+  ],
+  "total": 950000,
+  "fecha": {
+    "$date": "2025-09-25T14:20:00.000Z"
+  },
+  "estado": "cancelada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321f5"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321ab"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e9"
+      },
+      "cantidad": 1,
+      "precio_unitario": 220000
+    }
+  ],
+  "total": 220000,
+  "fecha": {
+    "$date": "2025-09-22T12:00:00.000Z"
+  },
+  "estado": "procesada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321f8"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321ae"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e1"
+      },
+      "cantidad": 1,
+      "precio_unitario": 2300000
+    }
+  ],
+  "total": 2300000,
+  "fecha": {
+    "$date": "2025-09-19T10:00:00.000Z"
+  },
+  "estado": "procesada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321f9"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321b0"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e5"
+      },
+      "cantidad": 1,
+      "precio_unitario": 680000
+    },
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e5"
+      },
+      "cantidad": 2,
+      "precio_unitario": 110000
+    }
+  ],
+  "total": 900000,
+  "fecha": {
+    "$date": "2025-09-18T13:45:00.000Z"
+  },
+  "estado": "cancelada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321fb"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321b2"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e7"
+      },
+      "cantidad": 1,
+      "precio_unitario": 550000
+    }
+  ],
+  "total": 550000,
+  "fecha": {
+    "$date": "2025-09-16T16:00:00.000Z"
+  },
+  "estado": "entregada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f0321fd"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321b5"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e8"
+      },
+      "cantidad": 2,
+      "precio_unitario": 420000
+    }
+  ],
+  "total": 840000,
+  "fecha": {
+    "$date": "2025-09-14T14:30:00.000Z"
+  },
+  "estado": "enviada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f032201"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321ba"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e4"
+      },
+      "cantidad": 1,
+      "precio_unitario": 900000
+    }
+  ],
+  "total": 900000,
+  "fecha": {
+    "$date": "2025-09-10T10:30:00.000Z"
+  },
+  "estado": "entregada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f032203"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321bc"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e3"
+      },
+      "cantidad": 1,
+      "precio_unitario": 60000
+    }
+  ],
+  "total": 60000,
+  "fecha": {
+    "$date": "2025-09-08T09:00:00.000Z"
+  },
+  "estado": "enviada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f032207"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a4"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e5"
+      },
+      "cantidad": 1,
+      "precio_unitario": 450000
+    }
+  ],
+  "total": 450000,
+  "fecha": {
+    "$date": "2025-09-04T12:45:00.000Z"
+  },
+  "estado": "entregada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f032209"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a7"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e3"
+      },
+      "cantidad": 1,
+      "precio_unitario": 120000
+    }
+  ],
+  "total": 120000,
+  "fecha": {
+    "$date": "2025-09-02T08:30:00.000Z"
+  },
+  "estado": "enviada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f03220a"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321a8"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e1"
+      },
+      "cantidad": 1,
+      "precio_unitario": 9500000
+    },
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e2"
+      },
+      "cantidad": 1,
+      "precio_unitario": 2500000
+    }
+  ],
+  "total": 12000000,
+  "fecha": {
+    "$date": "2025-09-01T11:40:00.000Z"
+  },
+  "estado": "entregada"
+},
+{
+  "_id": {
+    "$oid": "655768a3e748f3c70f03220b"
+  },
+  "usuario_id": {
+    "$oid": "655768a3e748f3c70f0321aa"
+  },
+  "productos": [
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e4"
+      },
+      "cantidad": 1,
+      "precio_unitario": 450000
+    },
+    {
+      "producto_id": {
+        "$oid": "60d5ec49c6d3b4e7a3b0f5e6"
+      },
+      "cantidad": 1,
+      "precio_unitario": 190000
+    }
+  ],
+  "total": 640000,
+  "fecha": {
+    "$date": "2025-08-30T15:00:00.000Z"
+  },
+  "estado": "procesada"
+}]
